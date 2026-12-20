@@ -11,7 +11,7 @@ import SwiftUI
 struct InTheNewsApp2App: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            ArticleListView()
         }
     }
 }
